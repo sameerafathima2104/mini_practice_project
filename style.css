@@ -1,0 +1,81 @@
+* { box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  margin: 0;
+  padding: 30px;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  padding: 25px 35px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 900px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+h1 { text-align: center; margin-bottom: 20px; }
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+input {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  flex: 1;
+  min-width: 100px;
+}
+
+button {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+button:hover { background: #574fd6; }
+
+.search-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+.search-bar input { flex: 2; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th, td {
+  padding: 8px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  font-size: 13px;
+}
+th { background: rgba(255,255,255,0.1); }
+
+.delete-btn {
+  background: #ff4d4d;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+.delete-btn:hover { background: #cc0000; }
+
+#statusMsg {
+  text-align: center;
+  font-weight: bold;
+  min-height: 20px;
+}

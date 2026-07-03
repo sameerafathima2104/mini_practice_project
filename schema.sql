@@ -1,0 +1,11 @@
+CREATE TABLE students (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    roll_no TEXT UNIQUE NOT NULL,
+    name TEXT NOT NULL,
+    sub1 INTEGER NOT NULL,
+    sub2 INTEGER NOT NULL,
+    sub3 INTEGER NOT NULL,
+    total INTEGER NOT NULL,
+    average REAL NOT NULL,
+    grade TEXT NOT NULL
+);

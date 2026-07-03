@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Result Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Student Result Manager</h1>
+
+    <form id="studentForm">
+      <input type="text" id="rollNo" placeholder="Roll No" required>
+      <input type="text" id="name" placeholder="Student Name" required>
+      <input type="number" id="sub1" placeholder="Subject 1 Marks" min="0" max="100" required>
+      <input type="number" id="sub2" placeholder="Subject 2 Marks" min="0" max="100" required>
+      <input type="number" id="sub3" placeholder="Subject 3 Marks" min="0" max="100" required>
+      <button type="submit">Add Student</button>
+    </form>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search by Roll No or Name">
+      <button id="searchBtn">Search</button>
+      <button id="resetBtn">Show All</button>
+    </div>
+
+    <table id="resultTable">
+      <thead>
+        <tr>
+          <th>Roll No</th>
+          <th>Name</th>
+          <th>Sub1</th>
+          <th>Sub2</th>
+          <th>Sub3</th>
+          <th>Total</th>
+          <th>Average</th>
+          <th>Grade</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="resultBody"></tbody>
+    </table>
+
+    <p id="statusMsg"></p>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
